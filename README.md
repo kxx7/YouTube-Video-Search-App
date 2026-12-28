@@ -33,14 +33,4 @@ The API key is stored in `MainActivity.java` as required by the assignment. For 
 - `app/src/main/res/layout/activity_main.xml`
 - `app/src/main/res/layout/item_video.xml`
 
-## Walkthrough Video Checklist
 
-For the required 3-5 minute video:
-
-1. Launch the app.
-2. Search for a topic, for example `android tutorial`.
-3. Show the loading indicator.
-4. Scroll through RecyclerView results.
-5. Change the sorting option and search again.
-6. Try an empty search to show validation.
-7. Briefly explain the source files and API usage.
