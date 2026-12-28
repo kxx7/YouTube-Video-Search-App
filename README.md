@@ -30,12 +30,15 @@ Build & Run:
 
 
 📂 Project Structure
+
+
 ├── app/
 │   ├── src/main/java/          # Application source code
 │   ├── src/main/res/           # Layouts, resources, and assets
 │   └── build.gradle            # Module-level Gradle configuration
 ├── build.gradle                # Project-level Gradle configuration
 └── settings.gradle             # Gradle settings
+
 
 
 🧪 How It Works
